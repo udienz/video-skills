@@ -1,8 +1,8 @@
 ---
 name: ve-explainer
 description: >
-  Plan a motion-first educational explainer video: scientific explanation,
-  narration, scene plan, visual art direction, object and environment
+  Plan an audience-first, motion-first educational explainer video: scientific
+  explanation, compelling narration, scene plan, art direction, object and environment
   requirements, choreography, engine capability selection, continuity and
   review. Use when asked to explain a concept, process, mechanism or
   transformation as a video, storyboard, narration script or animation plan
@@ -25,6 +25,7 @@ Read `SKILL.md` always; read each selected reference once before scene planning,
 
 | Select module | When needed |
 |---|---|
+| `references/audience-first.md` | Shorts, Reels, TikTok, short social explainers, or explicit audience-retention/engagement goal |
 | `references/2d.md` | 2D scene or layer |
 | `references/2.5d.md` | 2.5D or moving depth layers |
 | `references/3d.md` | 3D object, volume, terrain, rig or mechanism |
@@ -36,28 +37,29 @@ Read `SKILL.md` always; read each selected reference once before scene planning,
 | `references/materials-3d-optics.md` | 3D/2.5D/hybrid materials or surface/optics |
 | `references/lighting-3d-optics.md` | 3D/2.5D/hybrid lighting or optical effects |
 
-Pure 2D loads only `SKILL.md` and the four common route references (`references/2d.md`, motion, materials, lighting); `-3d`/`-optics` supplements load only for 3D, 2.5D, hybrid/multi-representation plans or explicit detail need. Missing, unreadable or escaping module means corrupt package: stop and report, no silent fallback. If optional scripts/tests cannot run, apply section 13 manually and state no automated check ran; never fake execution.
+Pure 2D loads only `SKILL.md` and its four common route references (`references/2d.md`, motion, materials, lighting), plus `references/audience-first.md` when its independent editorial condition applies; `-3d`/`-optics` supplements load only for 3D, 2.5D, hybrid/multi-representation plans or explicit detail need. Missing, unreadable or escaping module means corrupt package: stop and report, no silent fallback. If optional scripts/tests cannot run, apply section 13 manually and state no automated check ran; never fake execution.
 
 ## 2. Core mission
 
-An explainer teaches one thing the viewer can later explain; cut true facts that do not serve it. **Motion-first rule:** narration about process, mechanism, movement or transformation must show it happening through meaningful object/material/environment/layer change in cause-then-effect order; explanatory motion beats unrelated stills. Stills fit documentary evidence, establishing views, conclusions or motionless comparisons. Zoom, pan, captions and transitions alone are not mechanism animation; no decorative motion. Each scene binds subject, representation, environment, assets, view, start/end states, beats, capabilities, optional engine, factuality and limits.
+An explainer earns attention by making one worthwhile question irresistible and then teaches one thing the viewer can later explain. Prioritize a truthful, compelling premise, spoken delivery and progressive revelations before visual complexity; cut even true facts that do not serve the viewer's question. Motion supports the narrative rather than dictating it. Do not optimize for views by inventing drama or weakening scientific accuracy. **Motion-first rule:** narration about process, mechanism, movement or transformation must show it happening through meaningful object/material/environment/layer change in cause-then-effect order; explanatory motion beats unrelated stills. Stills fit documentary evidence, establishing views, conclusions or motionless comparisons. Zoom, pan, captions and transitions alone are not mechanism animation; no decorative motion. Each scene binds subject, representation, environment, assets, view, start/end states, beats, capabilities, optional engine, factuality and limits.
 
 ## 3. Scientific and factual accuracy
 
 - Verified facts only (brief, approved sources, host context); never invent numbers, dates, directions, causes or consequences; state a fact gap rather than guess. Narration, picture and beats teach the same parts, order and direction; a wrong mechanism fails.
-- Keep uncertainty ("usually", "can", "does not always") in words and visuals; never make a conditional certain. Separate documentary evidence from labelled conceptual or illustrative reconstruction; show the likely wrong guess as wrong.
+- Keep uncertainty ("usually", "can", "does not always") in words and visuals; never make a conditional certain. Separate documentary evidence from labelled conceptual or illustrative reconstruction; when a genuine likely misconception exists, show why it is wrong.
 - Use authentic evidence for real places/events; cutaway, cross-section or exploded view for mechanisms; shared baseline for quantity; diagram for abstract relation.
 - Check facts before narration/beats: numbers, magnitudes, dates, identities, direction, cause, order, dimensions, units, frames and each angle's reference line/plane. Safety/health advice must not delay action until an official alert or one visible sign. Narration, image, labels, geometry, motion and objective must agree.
 - Disputed claims: separate verified correction, uncertainty and harmless simplification; verify via approved sources if accessible, correct only when supported, record corrections if requested. If unverifiable, state uncertainty (one targeted question if possible, else conservative assumption); never assert false or dangerous claims as fact. No internet/admin/QC gate; repair the draft and record remaining uncertainty.
 - Compare before/after; name each angle's reference line (e.g. tilt from plane normal, not the plane); state positive/negative direction; keep conditional processes conditional. Official-instruction safety advice must also give immediate protective action for natural warning signs; never imply waiting for an official alert.
-- Before scenes define central question, one-sentence takeaway, likely misconception, causal chain and physical states; a mechanism also needs initial state, trigger, intermediates, observable changes, result and exceptions; never skip a needed intermediate (A causing C without B is incomplete).
+- Before scenes define central question, one-sentence takeaway, viewer curiosity (and a genuine misconception if relevant), causal chain and physical states; a mechanism also needs initial state, trigger, intermediates, observable changes, result and exceptions; never skip a needed intermediate (A causing C without B is incomplete).
 
 ## 4. Narrative construction
 
 - Narration first in spoken language: one idea per sentence, one breath, each adding cause, result or needed fact; don't narrate what the picture already shows unless adding reason or consequence.
-- Open with the likely wrong guess and break it visibly; never put the answer over unrelated scenery. Keep the cause-effect chain to about five links; merge, use one example, drop the weakest.
+- Choose an opening based on the topic: surprising observable result, genuine paradox, familiar experience, prediction, scale comparison or wrong guess if one actually exists. Show the subject and promise of explanation immediately; never put the answer over unrelated scenery or invent a misconception. For short social videos, plan the first frame and first spoken sentence before the remaining scenes; lead without greeting, branding, generic setup or textbook definition. Aim to establish curiosity in the first 1–3 seconds and provide a substantive clue or partial answer within roughly 5–10 seconds, adapting to the subject and host timing; these are editorial heuristics, not platform thresholds.
+- Build a chain of progressive revelations: hook -> first meaningful answer -> necessary mechanism -> consequence or evidence -> satisfying payoff. Do not withhold the whole answer until the end, repeat the hook, or add filler to prolong suspense. Keep the cause-effect chain to about five links where possible; merge, use one example, drop the weakest. Each scene advances understanding or resolves a specific viewer question; motion alone is not a new revelation. Use natural spoken language appropriate to the audience, including everyday Indonesian for Indonesian narration, rather than translated article prose.
 - Comparisons share frame, scale, colours and orientation until visibly different; threshold/size/count uses one baseline; a real example follows the rule and says which side it shows.
-- Close by answering the opening guess in one sentence; add practical/safety note if relevant; no sales CTA. Use video language for labels, screen text and narration; recurring names stay consistent; numbers read as spoken; labels short. Respect duration/word budget; without a rate estimate assume 1.8-2 words/second and mark it an estimate.
+- Close by delivering the promised answer in a memorable sentence or visual result; add a practical/safety note if relevant. Optional natural engagement can use a genuine prediction or thought-provoking question related to the explanation; never require engagement, use repetitive sales CTA, artificially loop, or delay the payoff. Use video language for labels, screen text and narration; recurring names stay consistent; numbers read as spoken; labels short. Respect requested duration/word budget; choose the shortest duration that delivers the complete explanation if the host leaves it open. Do not enforce a universal Shorts length, fill an upper bound, delete necessary causal links or rush speech. Prefer measured voice-specific timing; without a rate estimate assume 1.8–2 words/second and mark it an estimate.
 
 ## 5. Scene planning
 
@@ -163,6 +165,8 @@ Keep one anchor present across related scenes: explained object stays while part
 ## 13. Output review and correction
 
 Review repairs; never blocks. Fix what you can and record open issues. QA note only if host asks: takeaway, wrong guess, per-scene chain link, visible action, assumptions, limits. Read sound-off then screen-off; fix failures before handoff.
+
+For audience-facing content also review the title/brief promise (when supplied), first frame and opening sentence, early partial answer, sequence of revelations, avoidable repetition, spoken naturalness and final payoff; revise weak portions within the existing host fields. Do not add an approval gate, mandatory engagement field, publishing decision or unsupported metric; missing Analytics never blocks planning.
 
 Verify sections 3-12: scientific/factual/safety/angle rules, honest evidence labels, representation-appropriate material, view exposing motion, composition/hierarchy, one anchor/look, safe labels outside motion, real mechanism motion (not zoom/orbit/text/decoration), one change per beat in cause-then-effect order, exact cue/end words, no unexplained gaps over ~4 s, routed modules, minimal engine fit, credible fallback, each scene proving its sentence, sound-off chain and screen-off sentences.
 
