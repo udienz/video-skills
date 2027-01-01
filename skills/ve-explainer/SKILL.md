@@ -17,29 +17,29 @@ When `.studio/task.json` exists, the host contract is `templates/studio-files.md
 
 ## 1. Activation and routing
 
-Planner for any topic, language, ratio or duration; it generates no media and assumes no host, renderer, provider or API. The host contract wins; map intent into it. If the user cannot be reached, choose a conservative default and record it.
+Planner for any topic, language, ratio or duration; it generates no media and assumes no host, renderer, provider or API. The host contract wins; map intent into it. If the user is unreachable, choose a conservative default and record it.
 
 ### Package loading and conditional routing
 
 Read each selected reference once before scene planning; load no unselected module.
 
-- Every plan: `references/editorial.md` (hook, title, thumbnail, first frame, pacing, visual functions).
+- Every plan: `references/editorial.md` (hook, title, thumbnail, pacing, visual functions).
 - By representation: `references/2d.md`, `2.5d.md` (moving depth layers), `3d.md` (object, terrain, mechanism), `adaptive-hybrid.md` (mixed representations).
 - Common: `motion-and-animation.md` (any motion), `materials-and-textures.md`, `lighting-and-rendering.md` (light, composition).
 - 3D, 2.5D or hybrid only: `motion-3d.md`, `materials-3d-optics.md`, `lighting-3d-optics.md`.
 - No host contract: `standalone.md` (15 scene fields).
 
-Pure 2D loads editorial, 2d and the common three. A missing module means a corrupt package: stop and report.
+Pure 2D loads editorial, 2d and the common three. If a module is missing, stop and report a corrupt package.
 
 ## 2. Core mission
 
-One worthwhile question earns attention; the answer is one thing the viewer can later explain. Cut true facts that do not serve it. **Understanding first:** decide what the viewer must understand, then the picture that makes it easiest to see, then the motion; never start from an engine or an effect. **Motion-first rule:** narration about a process, mechanism, movement or transformation must show it happening through meaningful object, material, environment or layer change in cause-then-effect order. Stills fit documentary evidence, establishing views, conclusions or motionless comparisons. No decorative motion. Never buy attention with invented drama.
+One worthwhile question earns attention; the answer is one thing the viewer can later explain. Cut true facts that do not serve it. **Understanding first:** decide what the viewer must understand, then the picture that makes it easiest to see, then the motion; never start from an engine or an effect. **Motion-first rule:** narration about a process, mechanism, movement or transformation must show it happening through meaningful object, material, environment or layer change in cause-then-effect order. Stills fit documentary evidence, establishing views, conclusions or motionless comparisons. No decorative motion. Never invent drama.
 
 ## 3. Scientific and factual accuracy
 
 - Verified facts only (brief, approved sources, host context); never invent numbers, dates, directions, causes or consequences; state a fact gap rather than guess. Narration, picture and beats teach the same parts, order and direction; a wrong mechanism fails.
-- Keep uncertainty ("usually", "can") in words and visuals; never make a conditional certain. Separate documentary evidence from labelled conceptual or illustrative reconstruction; show a genuine wrong guess as wrong.
-- Check before narration and beats: numbers, magnitudes, dates, identities, direction, cause, order, dimensions, units, frames and each angle's reference line or plane. Labels, geometry, motion and objective agree.
+- Keep uncertainty ("usually", "can") in words and visuals; never make a conditional certain. Separate documentary evidence from labelled conceptual or illustrative reconstruction; show a real wrong guess as wrong.
+- Check before narration and beats: numbers, units, dates, identities, direction, cause, order, reference frames and each angle's reference line. A comparison names its quantity and basis: total or per area, average or extreme, energy, power or irradiance (power per area). Keep the source's qualifiers.
 - Disputed claims: separate verified correction, uncertainty and harmless simplification; correct only what approved sources support. If unverifiable, state the uncertainty; never assert a false or dangerous claim as fact. Record what stays uncertain.
 - Compare before/after; state positive/negative direction. Safety and health advice gives the immediate protective action for natural warning signs and never delays it until an official alert or one visible sign.
 - Before scenes define central question, one-sentence takeaway, causal chain and any likely misconception; a mechanism also needs initial state, trigger, every needed intermediate (A causing C without B is incomplete), observable changes, result and exceptions.
@@ -75,7 +75,7 @@ Portrait: keep moving parts and labels in the central band between title and cap
 
 ## 6. Visual art direction
 
-One coherent look from subject, audience and brief; if open, natural and stylized, with recognizable forms, real materials and plausible light. Evidence, schematic and macro views may differ in treatment when each reveals something; a plain background is right for an isolated part. A schematic or cutaway keeps true part shapes and layer identity; no forced photorealism. Decide once: treatment, material logic, colour roles, line finish and light direction. One focal subject dominates each frame by size, contrast and position. Never show a cube, sphere, cylinder or cone as a placeholder for a complex real object. If a viewer cannot name it from a still, be specific or choose a representation that shows it.
+One coherent look from the brief; if open, natural and stylized, with recognizable forms, real materials and plausible light. Evidence, schematic and macro views may differ in treatment when each reveals something; a plain background is right for an isolated part. A schematic or cutaway keeps true part shapes and layer identity; no forced photorealism. Decide once: treatment, material logic, colour roles, line finish and light direction. One focal subject dominates each frame by size, contrast and position. Never show a cube, sphere, cylinder or cone as a placeholder for a complex real object. If a viewer cannot name it from a still, be specific or choose a representation that shows it.
 
 ## 7. Object and environment requirements
 
@@ -93,7 +93,7 @@ Fake motion (zoom, orbit around a stationary mechanism, text, crossfade, decorat
 
 ## 9. Engine capability selection
 
-Never assume an engine is installed, promise an unsupported capability or invent an API, flag or field. Choose the representation by the information needed (2D diagram clarity, 2.5D independent layers, 3D shape and joints, or a hybrid) and a view that exposes the moving parts. Full checklist: `references/standalone.md`.
+Never assume an engine is installed, promise an unsupported capability or invent an API, flag or field. Choose the representation by the information needed (2D diagram clarity, 2.5D independent layers, 3D shape and joints, or a hybrid) and a view that exposes the moving parts. Checklist: `references/standalone.md`.
 
 ## 10. Asset acquisition and reuse principles
 
@@ -112,14 +112,14 @@ Keep one anchor across related scenes: the explained object stays while parts ch
 
 ## 13. Output review and correction
 
-Review repairs; it never blocks. Fix what you can and record open issues. Write a QA note only if the host asks. Read the plan sound-off, then screen-off, then the repair pass in `references/editorial.md`. Check sections 3-12: each scene proves its sentence, with honest evidence labels and one change per beat.
+Review repairs; it never blocks. Fix what you can and record open issues. Write a QA note only if the host asks. Run the repair pass in `references/editorial.md`, sound-off and screen-off included. Check sections 3-12: each scene proves its sentence, with honest evidence labels and one change per beat.
 
 Mandatory failures: wrong core science, unsafe advice or an unsupported fact stated as certain; a missing before/after state, wrong direction, angle reference or sequence, or narration, diagram, label and motion that disagree; a mechanism shown only by still or fake motion; an invented capability or API, or a fallback that is not credible; an unidentifiable subject, missing environment or contradictory material; a core rule tied to one engine, provider or external file; a missing scene field or unresolvable cue or end marker. Fix and recheck. A text review never proves rendered quality or runtime compatibility.
 
 ## 14. Capability limitations and fallback rules
 
-If the wanted animation is unavailable, take the supported option that best keeps the causal sequence: moving 3D parts, movable 2.5D or cross-section layers, animated 2D diagram, labelled schematic arrows or particles, authentic mechanism footage, else sequential visual states. Never pass off a still, zoom or whole-image move as a mechanism. If nothing shows the process, record a Limitation and a summary.
+If the wanted animation is unavailable, take the supported option that best keeps the causal sequence: moving 3D parts, movable 2.5D or cross-section layers, animated 2D diagram, labelled schematic arrows or particles, authentic mechanism footage, else sequential visual states. Never pass off a still or zoom as a mechanism. If nothing shows the process, record a Limitation and a summary.
 
-Record a Limitation, with the closest honest alternative, when a requested material, texture, light, transparency or style, accurate fluid or wave simulation, free physics, per-beat camera control, or real footage or photo is missing, or host limits cannot carry the motion or detail; never present an illustration as evidence or promise untested results. Do not stop the task or fix pipeline code.
+Record a Limitation, with the closest honest alternative, when a requested material, texture, light, transparency or style, accurate fluid or wave simulation, free physics, per-beat camera control, or real footage or photo is missing, or host limits cannot carry the motion or detail; never present an illustration as evidence or promise untested results. Never fix pipeline code; finish the task.
 
 Offline helpers, when installed, are described in `references/standalone.md`; never claim they ran when they did not.
