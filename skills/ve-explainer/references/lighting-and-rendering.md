@@ -10,7 +10,7 @@ Before a scene specifying lighting, shadows, composition, setting or rendered ap
 
 ## Supported techniques
 
-Keep one look: treatment, material logic, colour roles, line/surface finish, light direction; colour codes and labels keep meaning. Every scene needs an intentional setting with ground/support, surroundings, terrain, water/atmosphere and foreground/midground/background spatial relationships. Things rest on, hang from or join what holds them; nothing floats unless the explanation says so. Surroundings locate and explain, not decorate: show terrain, weather, room, sky or orbit path only when it helps the sentence.
+Keep a coherent visual language: treatment, material logic, colour roles, line/surface finish, light direction within related views; colour codes and labels keep meaning. Different modalities may use distinct treatments for clarity. Every scene needs an intentional setting: physical context/support and relevant spatial relationships when needed, or a purposeful plain background for an isolated part or abstract graphic. Things rest on, hang from or join what holds them; nothing floats unless the explanation says so. Surroundings locate and explain, not decorate: show terrain, weather, room, sky or orbit path only when it helps the sentence.
 
 Specify light direction, softness, shadows, contact shadows, highlights, depth separation, focal subject, camera viewpoint and hierarchy; keep direction/softness consistent in related scenes. Light models form: lit side, shadow side, highlight on wet/metal, soft contact shadow; no glow rings or neon unless requested. Depth: subject in front, supporting elements behind, distant things smaller/less detailed, with overlap, occlusion or fade; avoid a flat row of equal parts.
 
