@@ -14,7 +14,7 @@ Per process state moving/fixed parts, start/end, direction, relative speed/durat
 
 Only moving parts get beats; show stillness by contrast, never a "stays"/"does not move" beat or invented motion for a condition. Cue at change words or just before; key results land; each change gets its own words; split sentences hiding two changes and excess changes across scenes sharing anchor/view. State fixed parts, pivots/axes and contacts; never whole-object rotation as mechanism motion. Continuous-contact parts move together; one-way parts stay consistent per stroke (a valve that must close starts closed unless its cue opens it). If flow, deformation or a field cannot be simulated, animate a separate labelled illustrative layer without implying simulation. Quantify only when sourced or illustrative.
 
-Fake motion never counts: zoom, camera orbit around a stationary mechanism, moving text, crossfade, decorative particles, random rotation, floating shapes and background-only movement never replace subject motion. Short-form scenes: meaningful event about every 2-4 s when appropriate; one focal subject; no speech gap over ~4 s without something new.
+Fake motion never counts: zoom, camera orbit around a stationary mechanism, moving text, crossfade, decorative particles, random rotation, floating shapes and background-only movement never replace subject motion. Short-form scenes: meaningful event about every 2-4 s when appropriate; one focal subject; review unexplained gaps over ~4 s without something new, but allow purposeful observation of evidence or results; never force cuts or motion merely to meet a timer.
 
 ## Unsupported or unproven on this path
 
@@ -22,7 +22,7 @@ Rigged deformation, accurate fluid/wave simulation, unrestricted physics, automa
 
 ## Steps
 
-List causal chain and observable states; per beat name moving part, fixed reference, direction, start, checkpoint, end, cause, consequence and exact cue/end words; check contact and directional-part state. Review sound-off and screen-off; reject fake motion, static-state motion, crowded beats and gaps over ~4 s; record Limitation when falling back.
+List causal chain and observable states; per beat name moving part, fixed reference, direction, start, checkpoint, end, cause, consequence and exact cue/end words; check contact and directional-part state. Review sound-off and screen-off; reject fake motion, static-state motion, crowded beats and unexplained gaps over ~4 s; record Limitation when falling back.
 
 ## Failure and fallback
 
