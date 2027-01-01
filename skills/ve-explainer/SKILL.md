@@ -1,7 +1,7 @@
 ---
 name: ve-explainer
 description: >
-  Plan an audience-first, motion-first educational explainer video: scientific
+  Plan an audience-first, understanding-first educational explainer video: scientific
   explanation, compelling narration, scene plan, art direction, object and environment
   requirements, choreography, engine capability selection, continuity and
   review. Use when asked to explain a concept, process, mechanism or
@@ -15,7 +15,7 @@ user-invocable: true
 
 ## 1. Skill description and activation conditions
 
-Motion-first explainer planner for lesson, visuals, meaningful motion and capabilities; generates no media, assumes no host, renderer, provider, API or layout. Covers any topic, process, mechanism, transformation, comparison or scientific relation, language, ratio or duration; outputs video, storyboard or scene/narration/visual/motion plan.
+Understanding-first explainer planner for lesson, visual storytelling, meaningful motion and capabilities; generates no media, assumes no host, renderer, provider, API or layout. Covers any topic, process, mechanism, transformation, comparison or scientific relation, language, ratio or duration; outputs video, storyboard or scene/narration/visual/motion plan.
 
 Host contract (fields, limits, catalogue, engines, renderer) wins; map intent into it, else use section 5 generic plan. No assumed adapters/files; with an unreachable user choose a conservative default, record it and continue.
 
@@ -25,6 +25,7 @@ Read `SKILL.md` always; read each selected reference once before scene planning,
 
 | Select module | When needed |
 |---|---|
+| `references/visual-explanation.md` | All explainer plans; choose visual functions, perspective, continuity and review before selecting representations |
 | `references/audience-first.md` | Shorts, Reels, TikTok, short social explainers, or explicit audience-retention/engagement goal |
 | `references/2d.md` | 2D scene or layer |
 | `references/2.5d.md` | 2.5D or moving depth layers |
@@ -37,11 +38,11 @@ Read `SKILL.md` always; read each selected reference once before scene planning,
 | `references/materials-3d-optics.md` | 3D/2.5D/hybrid materials or surface/optics |
 | `references/lighting-3d-optics.md` | 3D/2.5D/hybrid lighting or optical effects |
 
-Pure 2D loads only `SKILL.md` and its four common route references (`references/2d.md`, motion, materials, lighting), plus `references/audience-first.md` when its independent editorial condition applies; `-3d`/`-optics` supplements load only for 3D, 2.5D, hybrid/multi-representation plans or explicit detail need. Missing, unreadable or escaping module means corrupt package: stop and report, no silent fallback. If optional scripts/tests cannot run, apply section 13 manually and state no automated check ran; never fake execution.
+Pure 2D loads `SKILL.md`, `references/visual-explanation.md` and its four common route references (`references/2d.md`, motion, materials, lighting), plus `references/audience-first.md` when its independent editorial condition applies; `-3d`/`-optics` supplements load only for 3D, 2.5D, hybrid/multi-representation plans or explicit detail need. Missing, unreadable or escaping module means corrupt package: stop and report, no silent fallback. If optional scripts/tests cannot run, apply section 13 manually and state no automated check ran; never fake execution.
 
 ## 2. Core mission
 
-An explainer earns attention by making one worthwhile question irresistible and then teaches one thing the viewer can later explain. Prioritize a truthful, compelling premise, spoken delivery and progressive revelations before visual complexity; cut even true facts that do not serve the viewer's question. Motion supports the narrative rather than dictating it. Do not optimize for views by inventing drama or weakening scientific accuracy. **Motion-first rule:** narration about process, mechanism, movement or transformation must show it happening through meaningful object/material/environment/layer change in cause-then-effect order; explanatory motion beats unrelated stills. Stills fit documentary evidence, establishing views, conclusions or motionless comparisons. Zoom, pan, captions and transitions alone are not mechanism animation; no decorative motion. Each scene binds subject, representation, environment, assets, view, start/end states, beats, capabilities, optional engine, factuality and limits.
+An explainer earns attention by making one worthwhile question irresistible and then teaches one thing the viewer can later explain. Prioritize a truthful, compelling premise, spoken delivery and progressive revelations before visual complexity; cut even true facts that do not serve the viewer's question. **Understanding-first rule:** choose the visual that makes each new fact or causal link easiest to understand, then choose meaningful motion, not the other way around. Show an observable phenomenon early when appropriate, isolate the relevant object, reveal hidden structure, demonstrate causality, and return to the result when useful. These are functions, not a fixed scene template. Motion supports the narrative rather than dictating it. Do not optimize for views by inventing drama or weakening scientific accuracy. **Motion-first rule:** narration about process, mechanism, movement or transformation must show it happening through meaningful object/material/environment/layer change in cause-then-effect order; explanatory motion beats unrelated stills. Stills fit documentary evidence, establishing views, conclusions or motionless comparisons. Zoom, pan, captions and transitions alone are not mechanism animation; no decorative motion. Each scene binds subject, representation, environment, assets, view, start/end states, beats, capabilities, optional engine, factuality and limits.
 
 ## 3. Scientific and factual accuracy
 
@@ -55,7 +56,7 @@ An explainer earns attention by making one worthwhile question irresistible and 
 
 ## 4. Narrative construction
 
-- Narration first in spoken language: one idea per sentence, one breath, each adding cause, result or needed fact; don't narrate what the picture already shows unless adding reason or consequence.
+- Co-plan the visual promise and spoken script before finalizing narration in spoken language: one idea per sentence, one breath, each adding cause, result or needed fact; don't narrate what the picture already shows unless adding reason or consequence.
 - Choose an opening based on the topic: surprising observable result, genuine paradox, familiar experience, prediction, scale comparison or wrong guess if one actually exists. Show the subject and promise of explanation immediately; never put the answer over unrelated scenery or invent a misconception. For short social videos, plan the first frame and first spoken sentence before the remaining scenes; lead without greeting, branding, generic setup or textbook definition. Aim to establish curiosity in the first 1–3 seconds and provide a substantive clue or partial answer within roughly 5–10 seconds, adapting to the subject and host timing; these are editorial heuristics, not platform thresholds.
 - Build a chain of progressive revelations: hook -> first meaningful answer -> necessary mechanism -> consequence or evidence -> satisfying payoff. Do not withhold the whole answer until the end, repeat the hook, or add filler to prolong suspense. Keep the cause-effect chain to about five links where possible; merge, use one example, drop the weakest. Each scene advances understanding or resolves a specific viewer question; motion alone is not a new revelation. Use natural spoken language appropriate to the audience, including everyday Indonesian for Indonesian narration, rather than translated article prose.
 - Comparisons share frame, scale, colours and orientation until visibly different; threshold/size/count uses one baseline; a real example follows the rule and says which side it shows.
@@ -63,7 +64,7 @@ An explainer earns attention by making one worthwhile question irresistible and 
 
 ## 5. Scene planning
 
-Per scene decide: what must the viewer see to believe the sentence; what changes while it is said (meaningful change moves, else a still may be right); representation (2D, 2.5D, 3D, footage, still); scene type and behavior.
+Before scene allocation, read `references/visual-explanation.md`. Sketch the viewer's question, information gain, visual function, focal object, causal state change and continuity anchor for each beat; merge beats into scenes where appropriate. Map these decisions into existing fields, not a new payload. Choose representation (2D, 2.5D, 3D, footage, still) only after deciding what the viewer needs to see. A justified still or uninterrupted authentic evidence is valid when no mechanism is being animated.
 
 | Scene type | Required visual behavior |
 |---|---|
@@ -89,7 +90,7 @@ Mechanism, process or transformation must not rely solely on a static image.
 | Differing cases | One frame, same scale/colours/orientation; vertical stack in portrait | Separate scenes or different zoom |
 | Quantity/threshold | Objects or height on shared baseline | Number alone or unreferenced bar |
 
-Portrait: keep moving parts and labels in the central band between title/caption areas; stack comparisons vertically. Landscape: use width for timelines/comparisons; host safe-zone rules win. Merge consecutive scenes differing only in background or caption into one scene with change. Keep one anchor present and recognizable: the explained object stays while parts change; what arrived stays while the next enters. Transitions only when state crosses the cut; a fade between unrelated pictures hides a missing connection. Avoid a new layout per sentence unless the topic moves place or subject.
+Portrait: keep moving parts and labels in the central band between title/caption areas; stack comparisons vertically. Landscape: use width for timelines/comparisons; host safe-zone rules win. Merge consecutive scenes differing only in background or caption into one scene with change. Keep one anchor present and recognizable: the explained object stays while parts change; what arrived stays while the next enters. Transitions carry an identifiable object, state, relation or explicitly signaled question across the cut; an unrelated fade hides a missing connection. Use a purposeful change of scale, cutaway or modality only when it reveals something the old view cannot. Avoid a new layout per sentence unless the topic moves place or subject.
 
 Unless a host supplies another contract, provide these 15 fields in this order for every scene (hosts may map names/limits; this skill adds no required scene field):
 
@@ -113,7 +114,7 @@ Unless a host supplies another contract, provide these 15 fields in this order f
 
 ## 6. Visual art direction
 
-One look across the video from subject, audience and brief; if open, natural stylized treatment with recognizable forms, real materials, plausible light, believable setting, simplified where helpful. Schematic/cutaway keeps true part shapes and layer/material identity; no forced photorealism or expensive detail. Decide once: treatment, material logic, colour roles, line/surface finish and light direction; colour codes/labels keep meaning. Describe objects by identity, recognizable silhouette, proportions, defining components, relationships and needed internal structure; never substitute cube/sphere/cylinder/cone for a complex real object (primitives may build internally, never appear as placeholder). If a viewer cannot name it from a still, be specific or choose a representation that shows it.
+One coherent visual language across the video from subject, audience and brief; allow different treatments across evidence, schematic, macro and abstract views where informative. Keep identity, semantic colour codes and spatial relations consistent; a purposeful plain isolation background can be better than a detailed setting when it removes irrelevant context. if open, natural stylized treatment with recognizable forms, real materials, plausible light, believable setting, simplified where helpful. Schematic/cutaway keeps true part shapes and layer/material identity; no forced photorealism or expensive detail. Decide once: treatment, material logic, colour roles, line/surface finish and light direction; colour codes/labels keep meaning. Describe objects by identity, recognizable silhouette, proportions, defining components, relationships and needed internal structure; never substitute cube/sphere/cylinder/cone for a complex real object (primitives may build internally, never appear as placeholder). If a viewer cannot name it from a still, be specific or choose a representation that shows it.
 
 ## 7. Object and environment requirements
 
@@ -128,7 +129,7 @@ Per process state moving/fixed parts, start/end state, direction, relative speed
 
 Only moving parts get beats; no "stays"/"does not move" beat and no invented motion for a condition. Cue at change words or just before; key results land; each change gets its own words; split sentences hiding two changes. Beyond host limits split scenes sharing anchor/view. State fixed parts, pivots/axes and contacts; never whole-object rotation as mechanism motion. Continuous-contact parts move together; one-way/directional parts stay consistent per stroke (a valve that must close starts closed unless its cue opens it). If flow/deformation/field cannot be simulated, animate a separate labelled illustrative layer without implying simulation. Quantify only when sourced or marked illustrative.
 
-Fake motion (zoom, orbit around stationary mechanism, text, crossfade, decoration, background movement) never replaces subject motion. Short-form scenes: meaningful event about every 2-4 s when appropriate; one focal subject; no gap over ~4 s. Full rules, beat patterns and examples: `references/motion-and-animation.md`; 3D/2.5D/hybrid: `references/motion-3d.md`; cue/end timing: section 11.
+Fake motion (zoom, orbit around stationary mechanism, text, crossfade, decoration, background movement) never replaces subject motion. Short-form scenes: meaningful event about every 2-4 s when appropriate; one focal subject; review unexplained gaps over ~4 s, but allow observation time when it advances understanding. Do not force a cut or motion solely to meet a timer. Full rules, beat patterns and examples: `references/motion-and-animation.md`; 3D/2.5D/hybrid: `references/motion-3d.md`; cue/end timing: section 11.
 
 ## 9. Engine capability selection
 
@@ -139,7 +140,7 @@ Engine-independent, capability-aware: name capabilities per scene; recommend eng
 3. **Asset reuse:** licensed detailed asset over generic primitive; procedural creation only when supported and none fits; keep moving parts/layers separate and consistent.
 4. **Required capabilities:** only shape, mesh conditioning, surface/material, terrain, parts/rig, layers, composition/render; fewest engines supplying a need (one or none valid); record capability/artifact/prerequisites, no forced chain.
 5. **Action beats:** initial state, trigger, moving element, direction/axis, target/final state, fixed neighbors, outcome, cue/end marker; explain cause by mechanism, not camera/title/whole-image.
-6. **Look and continuity:** recognizable form, material distinctness, purposeful setting, depth planes, consistent light/shadows/scale, one focal subject; 2D material via line weight/shading/silhouette, not photographic texture; no decoration.
+6. **Look and continuity:** recognizable form, material distinctness, purposeful setting or justified isolation, depth planes when useful, consistent light/shadows/scale within related views, one focal subject; 2D material via line weight/shading/silhouette, not photographic texture; no decoration.
 7. **Fallback:** preserve objective/causal sequence; without rig use movable cross-section layers, without solver use labelled schematic boundaries/arrows/particles, else record Limitation; never a still, zoom or whole-image move as mechanism.
 
 Guidance lives in selected representation, lighting and adaptive-hybrid modules plus supplements; combinations are guidance, not mandatory dependencies. Optional recommendation names engine/combination and supplied capability, never forcing an uninstalled tool. Detail: `references/materials-and-textures.md`, `references/lighting-and-rendering.md`, supplements; geometry in selected module. Unavailable material/light/style: Limitation and fallback.
@@ -152,29 +153,29 @@ Do not name asset files/IDs unless host allows/provides references; host resolve
 
 ## 11. Narration-to-visual synchronization
 
-- Narration first; place beats on its words: each meaningful change gets words where it happens; no two changes in one sentence and no described change without matching movement. Cause precedes effect.
+- Once narration and visual intent agree, place beats on its words: each meaningful change gets words where it happens; no two changes in one sentence and no described change without matching movement. Cause precedes effect.
 - Cue at words naming the change or just before; end after words where it finishes. Host cue/end markers use exact narration words; find end after cue so repeated words do not shorten a beat.
-- Let key results land; no stretch over ~4 s without something new; short vertical mechanisms change meaningfully every 2-3 s when content allows.
+- Let key results land; review stretches over ~4 s without something new; short vertical mechanisms change meaningfully every 2-3 s when content allows. A purposeful evidence hold is not filler; do not fabricate a change.
 - Beyond host limits split scenes sharing anchor/view; never crowd beats or merge changes. Use supplied measured word timings; else mark cues by exact words and state frame-accurate timing depends on host narration timing.
 - Spoken output: reuse final WAV for alignment/mux, verify duration/word timings against script, check intelligibility by listening or accepted speech check. ASR word times are estimates, never forced alignment.
 
 ## 12. Visual continuity
 
-Keep one anchor present across related scenes: explained object stays while parts change; what arrived stays while next enters; transitions carry state across cuts. Keep one look: treatment, material logic, colour roles, line/surface finish, light direction; colour codes/labels keep meaning. Reuse one requirement and same words for recurring shape, colour, material, size; position/orientation stay consistent unless visible change explains. Keep view/stage while mechanism continues; change view only when narration gives a reason or reveals what old view cannot. Comparisons and before/after share scale, orientation, colours and baseline. Reject slideshow drift: scenes differing only in background/caption become one scene with change; replace generic landscape behind a fact with the object, comparison or relation. Check continuity in order: anchor, position, direction, light, scale and colour meaning.
+Keep one anchor present across related scenes: explained object stays while parts change; what arrived stays while next enters; transitions carry state across cuts. Keep a coherent visual language: treatment, material logic, colour roles, line/surface finish, light direction within related views; colour codes/labels keep meaning. When switching modality or scale, use a landmark, matching orientation, explicit zoom/cutaway or brief label to orient the viewer. Revisit the same asset, view and state where possible to reveal a new consequence instead of resetting it. Reuse one requirement and same words for recurring shape, colour, material, size; position/orientation stay consistent unless visible change explains. Keep view/stage while mechanism continues; change view only when narration gives a reason or reveals what old view cannot. Comparisons and before/after share scale, orientation, colours and baseline. Reject slideshow drift: scenes differing only in background/caption become one scene with change; replace generic landscape behind a fact with the object, comparison or relation. Check continuity in order: anchor, position, direction, light, scale and colour meaning.
 
 ## 13. Output review and correction
 
 Review repairs; never blocks. Fix what you can and record open issues. QA note only if host asks: takeaway, wrong guess, per-scene chain link, visible action, assumptions, limits. Read sound-off then screen-off; fix failures before handoff.
 
-For audience-facing content also review the title/brief promise (when supplied), first frame and opening sentence, early partial answer, sequence of revelations, avoidable repetition, spoken naturalness and final payoff; revise weak portions within the existing host fields. Do not add an approval gate, mandatory engagement field, publishing decision or unsupported metric; missing Analytics never blocks planning.
+Apply the visual-explanation repair pass for every plan; for short social or explicit retention goals also use its optional editorial rubric for diagnosis, never as a separate approval gate or performance guarantee. For audience-facing content also review the title/brief promise (when supplied), first frame and opening sentence, early partial answer, sequence of revelations, avoidable repetition, spoken naturalness and final payoff; revise weak portions within the existing host fields. Do not add an approval gate, mandatory engagement field, publishing decision or unsupported metric; missing Analytics never blocks planning.
 
-Verify sections 3-12: scientific/factual/safety/angle rules, honest evidence labels, representation-appropriate material, view exposing motion, composition/hierarchy, one anchor/look, safe labels outside motion, real mechanism motion (not zoom/orbit/text/decoration), one change per beat in cause-then-effect order, exact cue/end words, no unexplained gaps over ~4 s, routed modules, minimal engine fit, credible fallback, each scene proving its sentence, sound-off chain and screen-off sentences.
+Verify sections 3-12: scientific/factual/safety/angle rules, honest evidence labels, representation-appropriate material, view exposing motion, composition/hierarchy, recognizable continuity across modalities, safe labels outside motion, real mechanism motion (not zoom/orbit/text/decoration), one change per beat in cause-then-effect order, exact cue/end words, no unexplained gaps over ~4 s, routed modules, minimal engine fit, credible fallback, each scene proving its sentence, sound-off chain and screen-off sentences.
 
 Mandatory failures: wrong core science, unsafe advice or unsupported fact as certain; missing before/after state, wrong direction/angle reference/sequence, or narration-diagram-label-motion disagreement; mechanism only by still/zoom/orbit/title/decoration; invented capability/API, unqualified runtime claim or noncredible fallback; unidentifiable subject, missing environment or contradictory material; core rule tied to one engine/provider/API/external file; missing scene field or unresolvable cue/end marker. Fix affected scenes; recheck them. Text review or dry run never proves rendered quality or runtime compatibility.
 
 ## 14. Capability limitations and fallback rules
 
-Unavailable animation: choose and state priority: detailed 3D object/environment; layered 2.5D; animated 2D diagram; authentic mechanism footage; sequential visual states. If nothing shows the process, record Limitation and summary; never call a static image mechanism explained.
+Unavailable animation: choose the least complex supported alternative that preserves the causal change: authentic mechanism footage, animated 2D diagram, layered 2.5D, moving 3D parts, or sequential labelled visual states as appropriate. No fixed complexity hierarchy; a static sequence is a limited fallback, not proven motion. If nothing shows the process, record Limitation and summary; never call a static image mechanism explained.
 
 Record Limitation when requested material, texture, lighting, transparency or style is missing (flat colours/vector art, fixed host look); accurate fluid/wave simulation, unrestricted physics/deformation or per-beat camera control is absent; documentary footage/photo is unavailable; or host field/beat/scene limits cannot carry the motion/detail. Name the gap and closest supported honest alternative; never present illustration as evidence or promise frame-accurate sync, photorealism or untested renderer results. Keep fallback when one capability fails; do not stop the task or fix pipeline code.
 
