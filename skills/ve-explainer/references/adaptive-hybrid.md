@@ -17,7 +17,8 @@ actually planned. Load only the representation modules for modalities actually p
 
 - Choose each scene's representation by what it must show: 2D for diagram clarity, 2.5D when
   independently moving layers or depth clarify the mechanism, 3D when physical shape, volume,
-  spatial relationships or mechanical joints make a material difference. A hybrid is allowed.
+  spatial relationships or mechanical joints make a material difference. A hybrid is allowed;
+  no type is mandatory.
 - Combine capabilities only when each supplies a needed capability. Record the supplied
   capability, intended artifact/representation and prerequisites for each choice.
 - Use combinations as guidance, not mandatory execution dependencies. Do not call all six
@@ -37,6 +38,20 @@ Remotion and HyperFrames remain possible downstream composition renderers; this 
 need their internal APIs. If a host uses another renderer, recommend capabilities in the same
 general terms. Write Engine recommendation with the suitable engine or combination and what
 capability it supplies. Leave it optional rather than forcing a tool that is not installed.
+
+## Host direction and adaptive choice
+
+A host prompt or task direction may prefer, require or forbid one visual type (`vector`, `model`,
+`photo`, `ai_image`, `render`). The host contract sets the fields and limits; report any conflict
+as the host asks. Within what it allows, keep the representation that shows the claim best:
+`vector` for abstract relations, quantities and comparisons; animated `model` for interacting
+parts whose shape, volume, spatial relationships or joints matter; authentic `photo` or footage
+for what is real; a hybrid when layers each carry part of the change. No type is mandatory by
+topic: never force `vector` over a model that shows the mechanism clearly, and never force 3D
+when a labelled drawing is clearer. When a direction forbids a medium, use the closest allowed
+moving representation (animated model, movable 2.5D layers, authentic footage or labelled
+sequential states); never fall back to a still or a decorative `ai_image` for a mechanism.
+Record the conflict and the chosen representation in the QA note.
 
 ## Steps
 
