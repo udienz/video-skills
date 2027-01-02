@@ -15,6 +15,8 @@ user-invocable: true
 
 When `.studio/task.json` exists, the host contract is `templates/studio-files.md` plus the task prompt, and this mode applies: read this file once, then `references/editorial.md` and only the route references of the chosen style. Skip the 15-field list, the QA-note wording, offline helpers and the asset and engine checklists in `references/standalone.md`. Every rule of sections 2-8 and 11-14 stays in force.
 
+Put each moving vector/model sequence in `visual.choreography` (1-6 beats per scene, exact `cue` and optional `until`). Describe all parts, including later reveals, and their initial visibility in `picture`. Never bake a later reveal into the starting image. Follow the host for `visual-requirements.json`: list real needs with matching scene IDs, including each required model/render subject. Keep actions empty or omitted where choreography supplies them. Vector scenes need no entry. When no entries apply and the host allows omission, omit the file. Never emit an empty requirements array or invent a prop. Report any conflicting host requirement.
+
 ## 1. Activation and routing
 
 Planner for any topic, language, ratio or duration; it generates no media and assumes no host, renderer, provider or API. The host contract wins; map intent into it. If the user is unreachable, choose a conservative default and record it.
@@ -112,11 +114,13 @@ Keep one anchor across related scenes: the explained object stays while parts ch
 
 ## 13. Output review and correction
 
-Review repairs; it never blocks. Fix what you can and record open issues. Write a QA note only if the host asks. Run the repair pass in `references/editorial.md`, sound-off and screen-off included. Check sections 3-12: each scene proves its sentence, with honest evidence labels and one change per beat.
+Review the evidence available at this stage. Repair before handoff. Never call an unresolved mandatory failure a pass. Follow host decision rules without adding an approval step. Write a QA note only if the host asks. Run the repair pass in `references/editorial.md`, sound-off and screen-off included. Check sections 3-12: each scene proves its sentence, with honest evidence labels and one change per beat.
 
-Mandatory failures: wrong core science, unsafe advice or an unsupported fact stated as certain; a missing before/after state, wrong direction, angle reference or sequence, or narration, diagram, label and motion that disagree; a mechanism shown only by still or fake motion; an invented capability or API, or a fallback that is not credible; an unidentifiable subject, missing environment or contradictory material; a core rule tied to one engine, provider or external file; a missing scene field or unresolvable cue or end marker. Fix and recheck. A text review never proves rendered quality or runtime compatibility.
+Mandatory failures: wrong core science, unsafe advice or an unsupported fact stated as certain; a missing before/after state, wrong direction, angle reference or sequence, or narration, diagram, label and motion that disagree; a mechanism shown only by still or fake motion; an invented capability or API, or a fallback that is not credible; an unidentifiable subject, missing environment or contradictory material; a core rule tied to one engine, provider or external file; a missing scene field or unresolvable cue or end marker. Fix and recheck. In existing review notes distinguish plan checks, asset checks and rendered checks. Mark unseen output unverified. For known gaps record a Limitation with scene, cue, expected change, evidence and remaining impact. A plan pass covers only the plan.
 
 ## 14. Capability limitations and fallback rules
+
+If the host returns `motion_refused`, `motion.not_made` or a failed cue, identify the lost cause and effect. Within allowed retries simplify that beat, separate moving parts or split the scene at a stable state. Keep the anchor, exact narration cues and result. Recheck the new sequence and adjacent cuts. Never retry an identical rejected plan or treat job success as motion evidence. If the host gives no repair opportunity, report the gap when visible. Do not claim access to later stages.
 
 If the wanted animation is unavailable, take the supported option that best keeps the causal sequence: moving 3D parts, movable 2.5D or cross-section layers, animated 2D diagram, labelled schematic arrows or particles, authentic mechanism footage, else sequential visual states. Never pass off a still or zoom as a mechanism. If nothing shows the process, record a Limitation and a summary.
 
