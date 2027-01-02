@@ -87,6 +87,8 @@ Mechanism, process or transformation must not rely solely on a static image.
 | Differing cases | One frame, same scale/colours/orientation; vertical stack in portrait | Separate scenes or different zoom |
 | Quantity/threshold | Objects or height on shared baseline | Number alone or unreferenced bar |
 
+Choose the picture for the sentence's claim, not the topic's scenery. A scene that explains a mechanism, a quantity or a comparison uses a labelled drawing (visual type `vector`, with `choreography` where it moves) that draws that sentence's claim; never an `ai_image` scenery picture of the topic, and never an `ai_image` whose description says no text, no labels or no arrows. A `photo` must match the scene's subject and setting: a desert-mirage scene needs a photo that shows a desert or road mirage, chosen by the source description, not the file name.
+
 Portrait: keep moving parts and labels in the central band between title/caption areas; stack comparisons vertically. Landscape: use width for timelines/comparisons; host safe-zone rules win. Merge consecutive scenes differing only in background or caption into one scene with change. Keep one anchor present and recognizable: the explained object stays while parts change; what arrived stays while the next enters. Transitions only when state crosses the cut; a fade between unrelated pictures hides a missing connection. Avoid a new layout per sentence unless the topic moves place or subject.
 
 Unless a host supplies another contract, provide these 15 fields in this order for every scene (hosts may map names/limits; this skill adds no required scene field):
