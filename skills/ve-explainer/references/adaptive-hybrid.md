@@ -15,10 +15,7 @@ actually planned. Load only the representation modules for modalities actually p
 
 ## Supported techniques
 
-- Choose each scene's representation by what it must show: 2D for diagram clarity, 2.5D when
-  independently moving layers or depth clarify the mechanism, 3D when physical shape, volume,
-  spatial relationships or mechanical joints make a material difference. A hybrid is allowed;
-  no type is mandatory.
+- Choose each scene's representation by what it must show; a hybrid is allowed and no type is mandatory.
 - Combine capabilities only when each supplies a needed capability. Record the supplied
   capability, intended artifact/representation and prerequisites for each choice.
 - Use combinations as guidance, not mandatory execution dependencies. Do not call all six
@@ -41,17 +38,7 @@ capability it supplies. Leave it optional rather than forcing a tool that is not
 
 ## Host direction and adaptive choice
 
-A host prompt or task direction may prefer, require or forbid one visual type (`vector`, `model`,
-`photo`, `ai_image`, `render`). The host contract sets the fields and limits; report any conflict
-as the host asks. Within what it allows, keep the representation that shows the claim best:
-`vector` for abstract relations, quantities and comparisons; animated `model` for interacting
-parts whose shape, volume, spatial relationships or joints matter; authentic `photo` or footage
-for what is real; a hybrid when layers each carry part of the change. No type is mandatory by
-topic: never force `vector` over a model that shows the mechanism clearly, and never force 3D
-when a labelled drawing is clearer. When a direction forbids a medium, use the closest allowed
-moving representation (animated model, movable 2.5D layers, authentic footage or labelled
-sequential states); never fall back to a still or a decorative `ai_image` for a mechanism.
-Record the conflict and the chosen representation in the QA note.
+A host prompt or task direction may prefer, require or forbid one visual type (`vector`, `model`, `photo`, `ai_image`, `render`); the owner's explicit choice wins. The host contract sets fields and limits; report a conflict as the host asks. Within what is allowed, pick each scene's type as SKILL.md §5 says, never forcing `vector` over a model that shows the mechanism or 3D over a clearer drawing. When a direction forbids a medium, use the closest allowed moving representation (animated model, movable 2.5D layers, authentic footage or labelled sequential states), never a still or decorative `ai_image` for a mechanism. Record the conflict and the choice in the QA note.
 
 ## Steps
 
@@ -73,15 +60,6 @@ Record the conflict and the chosen representation in the QA note.
   support.
 - Do not invent a pipeline adapter or force a capability chain not supplied by the host.
 - Do not claim hybrid output quality or runtime success from a plan alone.
-
-## Example
-
-A coastal mechanism uses a fixed 3D or textured terrain layer, independently movable 2.5D water
-surface and wave-front layers, and short 2D labels; only water layers move. The shore remains
-the common reference across modalities. If terrain creation is unavailable, retain the closest
-licensed fixed terrain; if layer motion is unavailable, use sequential schematic states of the
-same layers and view. Every engine recommendation states the supplied capability and remains
-optional.
 
 ## Failure and fallback
 

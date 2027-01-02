@@ -13,13 +13,16 @@ Write for a curious non-specialist unless the brief names someone. Fix one quest
 
 Studio: these are `title`, `publish.thumbnail_text`, `publish.thumbnail_scene` and the picture of S1. Studio prints the thumbnail words across the middle and lower part of a portrait picture, in lines of 12 characters: prefer a subject in the upper half and words of 12 letters or fewer.
 
-## 2. Hook that fits the voice
+## 2. Hook: demonstrate first
 
-Count words, not hopes: at 1.8 Indonesian words a second, 3 s is about 5 words and 10 s about 18 (English 2.4: 7 and 24). Use the host's rate if it differs.
+Count words, not hopes: at 1.8 Indonesian words a second, 3 s is about 5 words, 7 s about 13 and 10 s about 18 (English 2.4: 7, 17, 24). Use the host's rate, or measured timing when supplied.
 
-- First sentence: one short observation, paradox or consequence, about 8 words or fewer, clear without the title.
-- Finish the first causal clue by about word 18 in a short video. Explain something the title leaves open. A category name, repeated result or promise to explain earns no credit. Count through the end of the clue.
-- No greeting, "Tahukah kamu", definition or "video ini akan membahas".
+When the phenomenon can be observed, a Short runs:
+- 0-3 s: the viewer sees the event, change, oddity or comparison. The first sentence is one short observation, paradox or consequence, about 8 words or fewer, clear without the title.
+- 3-7 s: the question or its consequence is clear.
+- By about 10 s: the first cause clue is finished, counted through its last word. A category name, a repeated title or a promise to explain earns no credit; a definition or classification the question does not need comes after the first cause.
+
+When nothing can be shown (an abstract idea, a past event without footage) open on the nearest true evidence: the result, a familiar experience or a wrong guess people really make. Vary the opening by topic. Never invent drama, danger, numbers or events. No greeting, "Tahukah kamu" or "video ini akan membahas".
 
 Example, 14 words, about 8 s: "Aspal di depan tampak basah. Padahal kering. Itu cahaya langit yang dibelokkan udara panas."
 
@@ -29,9 +32,9 @@ Long videos: same opening, then each chapter opens its own question and pays it 
 
 Each link answers the last question and raises the next: "but why", "so what happens". Put the strongest visible change in the middle, not only at the end. Give a term after its example. Use everyday spoken language, varied sentence length and few numbers.
 
-Follow one event. After showing the outcome, trace back to its cause with a clear reset, then follow the change forward. Start demonstrating the cause before detouring into types, locations or history. Keep a prerequisite or safety warning early. Move optional contrasts after the main answer. On a longer cut spend extra time showing the hidden step. Close on the original subject completing the action or on a matched demonstration of the difference. Hold the result for inspection before cutting away.
+Follow one event. After showing the outcome, trace back to its cause with a clear reset, then follow the change forward. Start demonstrating the cause before detouring into types, locations or history. Keep a prerequisite or safety warning early. Close on the original subject completing the action or on a matched demonstration of the difference; hold the result for inspection before cutting away.
 
-Example for a moving mechanism: "Kenapa air tak kembali ke sumur? Saat piston turun, katup masuk menutup." Show the valve meeting its seat, then follow the displaced water. Use this only for a pump whose inlet actually closes on that stroke. Match the view to the device.
+**Information economy.** A Short prioritizes one main question. For each scene ask: does it answer that question, give new information, show a relevant change, merge with another scene, or deserve its own video? Cut repetition, category lists and side facts (a related mode or device the question does not ask about gets one clause at most). Keep an exception or qualifier when accuracy needs it.
 
 **Optional, only where the topic offers it:** a second question that opens as the first closes; a visual surprise that is a fact; a change of scale or viewpoint; a human reaction the situation really causes. One or two per video is plenty. Word each ending for its topic (a result, an image, a turn of phrase) instead of always "Jadi...".
 
@@ -41,10 +44,11 @@ Example for a moving mechanism: "Kenapa air tak kembali ke sumur? Saat piston tu
 
 Check opening, middle and ending separately; the middle is where most plans go flat.
 
-1. Estimate cue times from spoken words and voice rate, then prefer measured timing when supplied. Include sentence pauses. Check the opening, every interval between changes, scene boundaries and the tail after the final beat. A cut never resets the clock by itself.
-2. In Shorts aim for visible progress every 2-4 s during explanation. For each gap over ~4 s identify exactly what evidence needs inspection and why. New speech, labels, camera drift and an imperceptibly slow start cannot justify an unchanged mechanism. A short sentence gap still counts toward a longer visual hold.
-3. For a long scene (about 10 s or more), identify the intermediate states the audience can follow or the evidence they need time to read.
-4. For any unexplained gap split, compress or reorder it, or give an existing change its own words earlier. Never add motion or cuts only for the timer, and never drop a needed scientific step.
+1. Estimate cue times from spoken words and rate; measured timing wins. Include sentence pauses. Measure the whole timeline: the time before the first motion is visible, every interval between changes, gaps across scene boundaries (a cut never resets the clock) and the tail after the final beat.
+2. Aim for a meaningful change of visual information every 2-4 s. Each hold over ~4 s needs a reason you can state, such as evidence to read or a result to absorb. Zoom, subtitle changes, background movement, decorative highlights and image swaps without new information are not changes and never replace demonstrating the mechanism.
+3. A scene of about 10 s or more names the intermediate states the viewer follows.
+4. A payoff is not a static card repeating the narration: show the result or evidence, or hold a demonstration the viewer has just followed.
+5. Fix an unexplained gap by splitting, compressing, reordering, or giving an existing change its own words earlier. Never add motion or cuts only for the timer, and never drop a needed scientific step.
 
 ## 5. Picture by function
 
@@ -60,14 +64,14 @@ Pick what each beat needs; combine, repeat or skip freely.
 | Consequence | The changed state or evidence |
 | Payoff | The first picture again, now understood |
 
-For each beat note: the question, the new information, the one focal object, its state before and after, what carries over, and the words that cue it. Change representation only when the next fact needs it: photo for what is real, flat drawing for relations and paths, layers for depth, 3D when volume or joints matter. No quota for any of them. These notes go into the host's existing fields; they are not new ones.
+For each beat note: the question, the new information, the one focal object, its state before and after, what carries over, and the words that cue it. Change representation only when the next fact needs it: real photo or footage as evidence of what happened, AI image for context no photo gives, vector for spatial relations and mechanisms, 3D for shape, depth, structure and interacting parts. An explicit owner choice wins; no quota for any type. These notes go into the host's existing fields; they are not new ones.
 
 ### Carry the viewer across cuts
 
-- Repeat the subject's distinguishing shape, colour, orientation and one landmark in each relevant picture description. Match the last state to the next starting state. For a cutaway, locate the cut on the whole, retain the landmark inside, then return to the same exterior with the change visible. Signal a rewind or a new example explicitly.
+- Identity rules are in SKILL.md §12. Match each scene's last state to the next starting state. For a cutaway, locate the cut on the whole, keep the landmark inside, then return to the same exterior with the change visible. Signal a rewind or a new example explicitly.
 - Give a short reason for the view in existing planning or review text. If all scenes use one medium, check the hardest reveal against an alternative. Respect a requested style. Change medium only for a specific gain in clarity, evidence or depth.
 - Stage a simple, supported alternative for the most important change. Example: if a continuous fracture cannot be drawn, reveal short connected crack segments from the same origin, then separate the pieces along those lines. Keep later segments and fragments out of the opening state. A pulse over an already broken pane cannot demonstrate propagation.
-- At phone size check the beginning, middle and end of each label transition against the actual background. Keep text clear of captions, title, moving parts and other labels. Remove redundant headings. Stagger labels or move them to separate space. Use a contrasting fill or backing that reads without relying on a thin outline.
+- Compose for a 9:16 phone: a large, recognizable main subject, little dead space, important parts big enough to read, text inside the frame, and the picture, not the subtitle, carrying each relation. Check label transitions against the real background: clear of captions, title, moving parts and other labels, contrast without a thin outline, no repeated headings; stagger labels or give them separate space.
 
 ## 6. Never
 
@@ -75,14 +79,17 @@ Filler, repeated hooks, answers held back without a clue, clickbait, a title or 
 
 ## 7. Repair pass
 
-Repair the plan first. State what was actually inspected.
+Repair the plan first. Say what was inspected and at which evidence level (SKILL.md §13).
 
 1. Title, thumbnail words, first frame and first sentence alone: is the subject clear and the promise one and true?
-2. Word count to the first clue: within the budget of section 2?
-3. Pacing audit done for opening, middle and ending? Each scene adds something, or is merged or cut?
-4. Sound off, ignoring captions: can you follow the same subject from trigger through intermediate change to result? Screen off: does the narration explain why it happened? Apply these questions to the storyboard when only a plan exists.
-5. Ending: does it answer the promise in one sentence over the visible result?
+2. Opening timing (§2): demonstration by ~3 s, question by ~7 s, first cause clue finished by ~10 s?
+3. Pacing (§4) and information economy (§3): every scene earns its place?
+4. Silent comprehension: with sound and subtitles off, can the viewer follow the same subject from initial state through trigger and intermediate changes to the result? Judge by the material; an abstract concept may still need narration.
+5. Narration only: with the screen off, does the explanation still hold and give the cause?
+6. Alignment: does each object and change named appear when it is said?
+7. Continuity: can the viewer follow the same object from the start to the end of the mechanism?
+8. Payoff: is the opening question answered by a demonstration or evidence, not only a sentence?
 
-When rendered evidence is available compare each cue with frames before, during and after it. Classify the named change as complete, partial, absent or unverified. Check direction, visible progress on the spoken cue and the final state. Count only complete changes as executed. Distinguish purposeful holds from lost motion. A missing essential step needs repair even when every other beat works. Report uncertain cases separately. Never infer execution from a manifest alone.
+Before a render these check the storyboard, beats and written pictures. Nobody has seen the pictures, so never write "seen", "visually checked" or "verified in frames". When rendered frames exist, compare each cue with frames before, during and after it and class the change complete, partial, absent or unverified. Count only complete changes; tell purposeful holds from lost motion; a missing essential step needs repair even when the rest works. Never infer execution from a manifest. If motion fails, revise the choreography with supported means (enlarge the change, separate the part, split the scene) or record a Limitation; add no field the host schema rejects.
 
 Audience data counts only if supplied: compare similar topic, length and age, and treat causes as guesses.
