@@ -44,8 +44,7 @@ capability it supplies. Leave it optional rather than forcing a tool that is not
    3D object/terrain, authentic footage or still.
 2. For a hybrid scene define which modality owns each causal change, how layers register in
    scale, view, position and light, and which fixed reference keeps them aligned.
-3. Keep one anchor, one look and one colour meaning across modalities. State transitions only
-   when they carry state across the cut.
+3. Keep a recognizable anchor and coherent semantic colour meaning across modalities. Allow distinct evidence, diagram and macro treatments when they reveal new information; orient changes of scale/view. Transitions carry an object, state, relation or explicitly signaled explanatory question.
 4. Select only capabilities needed for each modality. Avoid decorative 3D or layers added just
    to use a tool.
 5. Give each modality a fallback that preserves objective and causal sequence, and record
