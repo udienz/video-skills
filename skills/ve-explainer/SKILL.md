@@ -73,7 +73,7 @@ Mechanism, process or transformation must not rely solely on a static image. Rea
 | Differing cases | One frame, same scale; vertical stack in portrait | Separate scenes or zoom |
 | Quantity/threshold | Objects or height on shared baseline | Number alone |
 
-Show the claim. Never substitute decorative `ai_image` scenery for an explanation. Prefer `vector` for abstract relations, quantities and comparisons, animated `model` for interacting parts, or authentic footage that shows the event. Use `choreography` for moving vectors and models. Add labels or arrows when needed. Never request "no labels" or "no arrows" when the claim needs them. Verify each photo's subject and setting against its source description. If unclear, inspect it or skip it. A filename alone is insufficient.
+Show the claim with the best visual: pick per scene by fidelity, clarity, attention, style and motion; no priority. Premium AI may be first when best within budget/capability; never force vector, cheap media or decorative scenery. Exact data/labels need verified deterministic overlays, even over AI; synthetic art illustrates, not proof. Use `choreography` and physical motion on cues; fix or switch bad/motionless results, report limits. Keep owner choices/rights; verify photo subject/setting vs its source or skip it; add labels/arrows, never ban them.
 
 Portrait: keep moving parts and labels in the central band between title and caption areas. Landscape: use width for timelines and comparisons; host safe-zone rules win. Merge consecutive scenes differing only in background or caption into one scene with a change. No new layout per sentence unless the topic moves place or subject.
 
